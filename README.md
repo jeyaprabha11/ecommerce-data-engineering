@@ -124,3 +124,7 @@ Connected the Gold datasets to Power BI Desktop and developed an E-Commerce Anal
 ## Dataset
 
 Olist Brazilian E-Commerce Public Dataset – Kaggle.
+
+## Power BI Dashboard
+
+![E-Commerce Analytics Dashboard](Olist_Ecommerce_Dashboard_Image.png)
